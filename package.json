@@ -2,18 +2,13 @@
   "dependencies": {
     "@ark-ui/solid": "^5.40.1",
     "@emotion/css": "^11.13.5",
-    "@solid-primitives/event-listener": "^3.0.0",
-    "@solid-primitives/media": "^4.0.0",
-    "@solid-primitives/resize-observer": "^4.1.0",
-    "@solid-primitives/storage": "^5.0.1",
     "@tanstack/solid-form": "^1.33.6",
     "@tanstack/solid-router": "^1.170.43",
     "@tanstack/solid-router-devtools": "^1.167.4",
     "@tanstack/solid-virtual": "^3.13.55",
     "es-toolkit": "^1.53.2",
     "solid-icons": "^2.0.0",
-    "solid-js": "^2.0.4",
-    "solid-toast": "^0.5.0",
+    "solid-js": "^1.9.20",
     "valibot": "^1.5.0"
   },
   "devDependencies": {
