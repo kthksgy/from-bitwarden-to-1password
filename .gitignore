@@ -4,5 +4,17 @@
 # Node.js
 node_modules
 
+# Panda CSS
+/src/styled-system
+/src/styled-system-studio
+
+# TanStack Router
+/.tanstack
+
 # TypeScript
 *.tsbuildinfo
+
+# Vite
+/dist
+/.env.local
+/.env.*.local

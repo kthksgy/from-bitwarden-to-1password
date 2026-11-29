@@ -8,7 +8,7 @@ export default defineConfig({
   endOfLine: "lf",
   experimentalOperatorPosition: "end",
   htmlWhitespaceSensitivity: "css",
-  ignorePatterns: [],
+  ignorePatterns: ["src/routeTree.gen.ts"],
   insertFinalNewline: true,
   jsdoc: {
     addDefaultToDescription: false,
@@ -43,7 +43,7 @@ export default defineConfig({
       "unknown",
     ],
     ignoreCase: false,
-    internalPattern: ["#"],
+    internalPattern: ["~/"],
     newlinesBetween: false,
     order: "asc",
     partitionByComment: false,

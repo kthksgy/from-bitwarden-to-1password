@@ -33,6 +33,10 @@
   "private": true,
   "scripts": {
     "oxlint": "oxlint",
+    "prepare": "panda codegen",
+    "tsc": "tsc --noEmit",
+    "vite": "vite --host",
+    "vite:build": "vite build",
     "vitest": "vitest"
   },
   "type": "module"

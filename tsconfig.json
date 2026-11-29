@@ -18,7 +18,7 @@
     "isolatedModules": true,
     "jsx": "preserve",
     "jsxImportSource": "solid-js",
-    "lib": ["esnext"],
+    "lib": ["DOM", "esnext"],
     "module": "esnext",
     "moduleDetection": "force",
     "moduleResolution": "bundler",
@@ -47,8 +47,8 @@
     "strictNullChecks": true,
     "strictPropertyInitialization": true,
     "target": "es2025",
-    "types": ["node"],
+    "types": ["node", "vite/client"],
     "verbatimModuleSyntax": true
   },
-  "include": ["oxfmt.config.ts", "oxlint.config.ts", "src"]
+  "include": ["oxfmt.config.ts", "oxlint.config.ts", "panda.config.ts", "src", "vite.config.ts"]
 }

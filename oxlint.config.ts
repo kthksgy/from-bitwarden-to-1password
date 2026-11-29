@@ -2,6 +2,7 @@ import { defineConfig } from "oxlint";
 
 export default defineConfig({
   categories: { correctness: "error" },
+  ignorePatterns: ["src/routeTree.gen.ts"],
   jsPlugins: ["eslint-plugin-solid"],
   options: { reportUnusedDisableDirectives: "warn", typeAware: true, typeCheck: true },
   plugins: ["eslint", "import", "oxc", "typescript"],
