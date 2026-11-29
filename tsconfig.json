@@ -16,9 +16,12 @@
     "forceConsistentCasingInFileNames": true,
     // "isolatedDeclarations": undefined, // 依存性の関数の戻り値をそのまま返すため。
     "isolatedModules": true,
+    "jsx": "preserve",
+    "jsxImportSource": "solid-js",
     "lib": ["esnext"],
-    "module": "nodenext",
+    "module": "esnext",
     "moduleDetection": "force",
+    "moduleResolution": "bundler",
     "noEmit": true,
     "noEmitOnError": true,
     "noErrorTruncation": true,
@@ -32,6 +35,9 @@
     "noUncheckedSideEffectImports": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
+    "paths": {
+      "~/*": ["./src/*"]
+    },
     "resolveJsonModule": true,
     "skipLibCheck": true,
     "strict": true,
@@ -40,9 +46,9 @@
     "strictFunctionTypes": true,
     "strictNullChecks": true,
     "strictPropertyInitialization": true,
-    "target": "esnext",
+    "target": "es2025",
     "types": ["node"],
     "verbatimModuleSyntax": true
   },
-  "include": ["oxfmt.config.ts", "oxlint.config.ts"]
+  "include": ["oxfmt.config.ts", "oxlint.config.ts", "src"]
 }
